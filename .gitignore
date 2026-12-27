@@ -1,0 +1,11 @@
+# Rust build artifacts
+/target/
+
+# Installer output (distribute via GitHub Releases)
+/dist/
+
+# Runtime user data
+notes.json
+config.json
+clipboard.json
+*.log
